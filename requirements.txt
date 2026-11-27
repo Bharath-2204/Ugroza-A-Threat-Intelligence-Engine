@@ -1,0 +1,12 @@
+# Versions present in the development virtual environment; not a fresh-install lockfile.
+streamlit==1.59.2
+boto3==1.43.51
+requests==2.34.2
+ddgs==9.14.4
+
+# STIX export and standards validation.
+stix2==3.0.1
+stix2-validator==3.2.0
+
+# Shared reviewer response contract validation.
+jsonschema==4.26.0

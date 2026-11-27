@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Ugroza emitted subset of MITRE Navigator layer format 4.5",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["name", "versions", "domain", "description", "techniques", "legendItems", "metadata"],
+  "properties": {
+    "name": {"type": "string", "minLength": 1},
+    "versions": {
+      "type": "object", "additionalProperties": false,
+      "required": ["navigator", "layer"],
+      "properties": {
+        "navigator": {"const": "5.2.0"},
+        "layer": {"const": "4.5"},
+        "attack": {"type": "string", "pattern": "^[0-9]+(\\.[0-9]+)?$"}
+      }
+    },
+    "domain": {"const": "enterprise-attack"},
+    "description": {"type": "string"},
+    "techniques": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["techniqueID", "color", "comment", "enabled", "metadata", "links"],
+        "properties": {
+          "techniqueID": {"type": "string", "pattern": "^T[0-9]{4}(\\.[0-9]{3})?$"},
+          "color": {"const": "#4b7bec"},
+          "comment": {"type": "string"},
+          "enabled": {"const": true},
+          "metadata": {"$ref": "#/$defs/metadata"},
+          "links": {
+            "type": "array",
+            "items": {
+              "type": "object", "additionalProperties": false,
+              "required": ["label", "url"],
+              "properties": {"label": {"type": "string"}, "url": {"type": "string", "format": "uri"}}
+            }
+          }
+        }
+      }
+    },
+    "legendItems": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["label", "color"],
+        "properties": {"label": {"type": "string"}, "color": {"const": "#4b7bec"}}
+      }
+    },
+    "metadata": {"$ref": "#/$defs/metadata"}
+  },
+  "$defs": {
+    "metadata": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["name", "value"],
+        "properties": {"name": {"type": "string"}, "value": {"type": "string"}}
+      }
+    }
+  }
+}

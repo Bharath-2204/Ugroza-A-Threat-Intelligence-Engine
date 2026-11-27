@@ -1,0 +1,61 @@
+{
+  "actor": "Scattered Spider",
+  "description": "Known category errors from the user-provided draft export; these are regression inputs, not endorsed classifications.",
+  "claims": [
+    {
+      "claim_id": "C1",
+      "field": "aliases",
+      "value": "Scattered Spider",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "quote": "Also known as: Roasted 0ktapus, Octo Tempest, Storm-0875, UNC3944"
+        }
+      ]
+    },
+    {
+      "claim_id": "C6",
+      "field": "origin",
+      "value": "native English-speaking",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "quote": "is a native English-speaking cybercriminal group active since at least 2022."
+        }
+      ]
+    },
+    {
+      "claim_id": "C19",
+      "field": "execution",
+      "value": "phishing, push bombing, SIM swap attacks",
+      "evidence": [
+        {
+          "source_id": "S11",
+          "quote": "Scattered Spider threat actors are considered experts in social engineering and use multiple social engineering techniques, especially phishing, push bombing, and subscriber identity module (SIM) swap attacks, to obtain credentials, install remote access tools, and/or bypass multi-factor authentication (MFA)."
+        }
+      ]
+    },
+    {
+      "claim_id": "C22",
+      "field": "lateral_movement",
+      "value": "targeting existing systems management tools and endpoint detection and response platforms",
+      "evidence": [
+        {
+          "source_id": "S7",
+          "quote": "Frequent targeting of existing systems management tools and even endpoint detection and response (EDR) platforms, in addition to hypervisors and cloud management tools."
+        }
+      ]
+    },
+    {
+      "claim_id": "C24",
+      "field": "command_and_control",
+      "value": "ransomware-as-a-service (RaaS) partnerships",
+      "evidence": [
+        {
+          "source_id": "S7",
+          "quote": "Since at least April 2025, the group has partnered with the DragonForce RaaS program, operated by the group we track as Slippery Scorpius, to extort victims."
+        }
+      ]
+    }
+  ]
+}
